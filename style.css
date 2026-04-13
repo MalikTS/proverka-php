@@ -1,0 +1,20 @@
+.box1 h2 {
+    float: left;
+}
+
+
+.box1 button {
+    float: right;
+}
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.container div {
+    padding: 10px;
+}
